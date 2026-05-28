@@ -1,0 +1,308 @@
+html, body {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none;
+}
+
+#root {
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 1rem 1.25rem 1.5rem;
+    text-align: center;
+}
+
+.uc-popup-root {
+    text-align: left;
+}
+
+.uc-popup-root > div:first-child {
+    display: flex;
+    justify-content: center;
+}
+
+.uc-popup-root h1 {
+    text-align: center;
+}
+
+
+.uc-tri-state {
+    display: flex;
+    gap: 0.35rem;
+    flex-wrap: wrap;
+}
+
+.uc-tri-state-option {
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+    font-size: 0.75rem;
+    cursor: pointer;
+}
+
+.uc-setting-block-inner {
+    text-align: left;
+    padding: 0.35rem 0;
+}
+
+.uc-setting-name {
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.uc-setting-hint {
+    font-size: 0.7rem;
+    opacity: 0.75;
+    margin: 0.2rem 0 0.4rem;
+}
+
+.uc-setting-hint-inline {
+    margin-top: 0.35rem;
+}
+
+.uc-advanced-panel .flexy table {
+    width: 100%;
+}
+
+.uc-advanced-panel {
+    max-height: 560px;
+    overflow-y: auto;
+    scrollbar-width: none;        /* Firefox */
+    -ms-overflow-style: none;     /* IE / Edge */
+}
+
+.uc-advanced-panel::-webkit-scrollbar {
+    display: none;                /* Chrome / Safari */
+}
+
+.logo {
+    height: 11em;
+    will-change: filter;
+    transition: filter 300ms;
+}
+
+.logo:hover {
+    filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+    /* filter: drop-shadow(0 0 2em lime); */
+    filter: drop-shadow(0 0 1rem lime);
+}
+
+@keyframes logo-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    a:nth-of-type(2) .logo {
+        animation: logo-spin infinite 20s linear;
+    }
+}
+
+.card {
+    padding: 2em;
+}
+
+.read-the-docs {
+    color: #888;
+}
+
+.uc-config-error {
+    color: #ff6b6b;
+    font-size: 12px;
+    margin: 8px 0;
+}
+
+.advanced-label {
+    width: 5.5rem;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+input[type=file]::file-selector-button {
+    margin-right: 2rem;
+    border: none;
+    background: lime;
+    padding: 10px 20px;
+    border-radius: 2rem;
+    color: black;
+    cursor: pointer;
+    transition: background .2s ease-in-out;
+}
+
+input[type=file] {
+    width: 9.6rem;
+    max-width: 100%;
+}
+
+.advanced-settings-file-input-container {
+    padding: 0;
+}
+
+input[type=file]::file-selector-button:hover {
+    background: limegreen;
+}
+
+.advanced-settings-button {
+    background-color: transparent;
+    margin: 1rem auto;
+    display: block;
+    height: 2.4rem;
+    border: 1px solid lime;
+    font-size: 0.9rem;
+    min-width: 10rem;
+}
+
+.toggle-settings-save-button {
+    background-color: transparent;
+    margin: 1rem auto;
+    display: block;
+    width: 8rem;
+    height: 2.4rem;
+    border: 1px solid lime;
+    font-size: 0.9rem;
+}
+
+.advanced-settings-button:hover {
+    background-color: limegreen;
+    color: black;
+}
+
+.my-1 {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.advanced-label {
+    font-size: 0.8rem;
+}
+
+.advanced-settings-button-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.advanced-settings-button-container-button {
+    background-color: transparent;
+    font-size: 0.9rem;
+    width: 45%;
+    min-width: 6.4rem;
+    height: 2.4rem;
+    border: 1px solid lime;
+}
+
+.advanced-settings-button-container-button:hover {
+    background-color: limegreen;
+    color: black;
+}
+
+.advanced-settings-text-input {
+    width: calc(100% - 1rem);
+    height: 2rem;
+    padding: 0 0.5rem;
+    background-color: #111;
+    color: #e8e8e8;
+    border: 1px solid rgba(132, 204, 22, 0.35);
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-family: "Montserrat", sans-serif;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    outline: none;
+    cursor: pointer;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.advanced-settings-text-input:hover {
+    border-color: rgba(132, 204, 22, 0.7);
+    box-shadow: 0 0 0 2px rgba(132, 204, 22, 0.08);
+}
+
+.advanced-settings-text-input:focus {
+    border-color: lime;
+    box-shadow: 0 0 0 3px rgba(132, 204, 22, 0.15);
+}
+
+/* Custom chevron for selects */
+select.advanced-settings-text-input {
+    appearance: none;
+    -webkit-appearance: none;
+    padding-right: 1.8rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2384cc16' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.55rem center;
+    text-align: left;
+}
+
+/* Password input styling */
+input[type="password"].advanced-settings-text-input,
+input[type="text"].advanced-settings-text-input {
+    text-align: left;
+    letter-spacing: 0.01em;
+}
+
+input[type="password"].advanced-settings-text-input::placeholder,
+input[type="text"].advanced-settings-text-input::placeholder {
+    color: rgba(200, 200, 200, 0.35);
+    font-size: 0.75rem;
+}
+
+.advanced-settings-text-input-container {
+    width: 100%;
+    padding: 0;
+}
+
+.advanced-table {
+    /* width: 100%; */
+    table-layout: fixed;
+    /* Optional: enforces equal column widths */
+    /* border-collapse: collapse; Optional: for tighter cell borders */
+}
+
+.advanced-label {
+    height: 2.4rem;
+}
+
+
+.back-button {
+    text-decoration: none;
+    display: inline-block;
+    height: 2rem;
+    width: 40%;
+    border-radius: 2rem;
+    align-items: center;
+    background-color: transparent;
+    color: lime;
+    border: 1px solid lime;
+    font-size: 0.8rem;
+}
+
+.advanced-title-container {
+    display: flex;
+    /* justify-content: space-evenly;
+    align-items: center; */
+    margin-bottom: 1rem;
+}
+
+.back-button-container {
+    width: 12rem;
+}
+
+.advanced-title {
+    height: 2.4rem;
+    width: 100%;
+    font-size: 1rem;
+}

@@ -1,0 +1,636 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap'); */
+
+.montserrat-400{
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Montserrat300";
+    src: url("assets/Montserrat300.ttf");
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Montserrat400";
+    src: url("assets/Montserrat400.ttf");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Ubuntu400";
+    src: url("../assets/Ubuntu400.ttf") format('truetype');
+    /* src: url('chrome-extension://ajjpnlhbibppmlioopmbiaiclhakkgak/fonts/Ubuntu400.ttf') format('truetype'); */
+    font-weight: 400;
+    font-style: normal;
+}
+
+.hover-button{
+    background-color: transparent;
+    font-size: 12px;
+    min-width: 80px;
+    height: 28px;
+    border: 1px solid white;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    color: white;
+    margin-left: 16px;
+    border-radius: 16px;
+}
+
+.hover-button:hover{
+    background-color: limegreen;
+    color: black;
+    border: 1px solid black;
+}
+
+.custom-textarea{
+    background-color: transparent;
+    color: white;
+    width: calc(100% - 1rem);
+    padding: 0.5rem;
+    margin: 0.5rem 0;
+}
+
+.gemini-div{
+    background-color: #242424;
+    color: white;
+    border: 1px solid white;
+    min-height: 4rem;
+}
+
+.send-gemini-button{
+    background-color: transparent;
+    font-size: 12px;
+    min-width: 80px;
+    height: 28px;
+    border: 1px solid white;
+    color: white;
+    border-radius: 16px;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+
+.send-gemini-button:hover{
+    background-color: limegreen;
+    color: black;
+    border: 1px solid black;
+}
+
+
+.gpt-extra-text{
+    padding-right: 0.5rem;
+    
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.gpt-container{
+    min-height: 8rem;
+    width: calc(100% - 2rem);
+    padding: 1rem;
+    border: 1px solid black;
+}
+
+
+.gemini-title-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.gemini-title-logoandtext{
+    display: flex;
+}
+
+.gemini-title-logo{
+    height: 2rem;
+    margin-right: 1rem !important;
+}
+
+.gemini-title-logo:hover{
+    filter: drop-shadow(0 0 16px lime);
+}
+
+.gemini-question-part{
+    padding-bottom: 1rem;
+    border-bottom: 1px solid white;
+}
+
+.gemini-answer-section{
+    margin-top: 1rem;
+}
+
+.uc-page-ai-fab {
+    position: fixed;
+    z-index: 10000;
+    bottom: 24px;
+    right: 24px;
+    height: 52px;
+    max-width: 52px;
+    border-radius: 26px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(28, 28, 30, 1);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    display: flex;
+    align-items: center;
+    padding: 0;
+    box-sizing: border-box;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    transition: max-width 1.2s linear 0.2s, background-color 0.2s linear 0.2s, border-color 0.2s linear 0.2s, padding 1.2s linear 0.2s;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.uc-page-ai-fab:hover {
+    max-width: 600px;
+    background: rgba(28, 28, 30, 1);
+    transition: max-width 2s linear 0.2s, background-color 0.2s linear 0.2s, border-color 0.2s linear 0.2s, padding 2s linear 0.2s, box-shadow 0.2s linear 0.2s;
+}
+
+.uc-page-ai-fab:hover,
+.uc-page-ai-fab.uc-fab-left:hover,
+.uc-page-ai-fab.uc-fab-right:hover {
+    border-color: rgba(132, 204, 22, 0.8) !important;
+    box-shadow: 0 8px 32px rgba(132, 204, 22, 0.35) !important;
+}
+
+/* Dynamic positioning based on screen side */
+.uc-page-ai-fab.uc-fab-left {
+    flex-direction: row;
+}
+.uc-page-ai-fab.uc-fab-left:hover {
+    padding: 0 12px 0 0;
+}
+.uc-page-ai-fab.uc-fab-left .uc-page-ai-fab-actions {
+    margin-left: 6px;
+    margin-right: 0;
+}
+
+.uc-page-ai-fab.uc-fab-right {
+    flex-direction: row-reverse;
+}
+.uc-page-ai-fab.uc-fab-right:hover {
+    padding: 0 0 0 12px;
+}
+.uc-page-ai-fab.uc-fab-right .uc-page-ai-fab-actions {
+    margin-right: 6px;
+    margin-left: 0;
+}
+
+/* Prevent hover-expand while the button is being dragged */
+.uc-page-ai-fab.uc-fab-dragging,
+.uc-page-ai-fab.uc-fab-dragging:hover {
+    max-width: 52px !important;
+    padding: 0 !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+}
+
+.uc-page-ai-fab.uc-fab-dragging .uc-page-ai-fab-actions {
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
+
+.uc-page-ai-fab-logo {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    background: transparent !important;
+}
+
+@keyframes uc-fab-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.uc-page-ai-fab-logo img {
+    width: 52px;
+    height: 52px;
+    pointer-events: none;
+    object-fit: cover;
+    border-radius: 50%;
+    background: transparent !important;
+    animation: uc-fab-spin 10s linear infinite;
+}
+
+.uc-page-ai-fab:hover .uc-page-ai-fab-logo img {
+    animation: uc-fab-spin 3s linear infinite;
+}
+
+.uc-page-ai-fab-actions {
+    display: flex;
+    gap: 4px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s linear;
+}
+
+.uc-page-ai-fab:hover .uc-page-ai-fab-actions {
+    opacity: 1;
+    pointer-events: auto;
+    transition-delay: 1.0s;
+}
+
+.uc-page-ai-fab-btn {
+    background: transparent;
+    border: none;
+    color: #e8e8e8;
+    font-size: 13px;
+    padding: 8px 12px;
+    border-radius: 16px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.15s ease, color 0.15s ease;
+    font-family: inherit;
+}
+
+.uc-page-ai-fab-btn:hover {
+    background: rgba(132, 204, 22, 0.15);
+    color: #84cc16;
+}
+
+.uc-page-ai-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10002;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    box-sizing: border-box;
+    animation: uc-overlay-in 0.15s ease;
+}
+
+@keyframes uc-overlay-in {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+.uc-page-ai-panel {
+    background-color: #09090b;
+    color: #fafafa;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    width: min(680px, 100%);
+    max-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 0 120px rgba(255, 255, 255, 0.06), 0 24px 64px rgba(0, 0, 0, 0.6);
+    animation: uc-panel-in 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes uc-panel-in {
+    from { opacity: 0; transform: translateY(10px) scale(0.98); }
+    to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.uc-page-ai-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px 16px;
+    border-bottom: none;
+    position: sticky;
+    top: 0;
+    background-color: rgba(9, 9, 11, 0.95);
+    backdrop-filter: blur(8px);
+    z-index: 1;
+    gap: 12px;
+}
+
+.uc-page-ai-header-title {
+    font-size: 15px;
+    font-weight: 600;
+    text-align: left;
+    line-height: 1.4;
+    color: #f0f0f0;
+    flex: 1;
+    min-width: 0;
+}
+
+.uc-page-ai-close-btn {
+    flex-shrink: 0;
+    background: transparent;
+    color: #a0a0a0;
+    border: none;
+    border-radius: 6px;
+    padding: 6px;
+    font-size: 16px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.uc-page-ai-close-btn:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #fff;
+}
+
+.uc-page-ai-content {
+    padding: 20px 24px 28px;
+    overflow-y: auto;
+    text-align: left;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.uc-page-ai-content::-webkit-scrollbar {
+    display: none;
+}
+
+.uc-page-ai-content h3 {
+    margin: 18px 0 8px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #84cc16;
+}
+
+.uc-page-ai-content ul {
+    margin: 0 0 14px;
+    padding-left: 18px;
+}
+
+.uc-page-ai-content ul li {
+    margin-bottom: 5px;
+    color: #d0d0d0;
+}
+
+.uc-page-ai-summary-text {
+    line-height: 1.65;
+    margin: 0 0 14px;
+    color: #d8d8d8;
+}
+
+.uc-page-ai-meta,
+.uc-page-ai-tags {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.45);
+    margin-bottom: 14px;
+}
+
+.uc-page-ai-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.uc-page-ai-loading {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 14px;
+}
+
+.uc-page-ai-error {
+    color: #ff8a8a;
+    font-size: 14px;
+}
+
+.uc-page-ai-mode-picker {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.uc-page-ai-mode-btn {
+    width: 100%;
+    text-align: left;
+    background: transparent !important;
+    color: #e8e8e8;
+    border: none !important;
+    border-radius: 12px;
+    padding: 8px 12px !important;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: auto !important;
+    min-height: 52px;
+    line-height: normal !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+}
+
+.uc-page-ai-mode-btn:hover {
+    background-color: rgba(255, 255, 255, 0.06) !important;
+}
+
+.uc-page-ai-mode-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.03);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    flex-shrink: 0;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.uc-page-ai-mode-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.uc-page-ai-mode-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #f0f0f0;
+}
+
+.uc-page-ai-mode-desc {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.45);
+    line-height: 1.3;
+}
+
+.uc-page-ai-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.uc-page-ai-action-btn {
+    flex: 1;
+    min-width: 140px;
+    background: transparent !important;
+    color: #e8e8e8 !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 8px !important;
+    padding: 8px 14px !important;
+    font-size: 13px !important;
+    font-family: inherit !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    line-height: 1 !important;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.uc-page-ai-action-btn:hover {
+    background-color: rgba(132, 204, 22, 0.12) !important;
+    border-color: rgba(132, 204, 22, 0.45) !important;
+}
+
+.uc-page-ai-save-status {
+    margin-top: 12px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+}
+
+.uc-page-ai-save-ok {
+    color: #84cc16;
+}
+
+.uc-memory-search-wrapper {
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin: 16px 0;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 999px;
+    padding: 4px 6px;
+    transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.uc-memory-search-wrapper:focus-within {
+    border-color: rgba(255, 255, 255, 0.25);
+    background: rgba(255, 255, 255, 0.06);
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1);
+}
+
+.uc-memory-search-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.4);
+    margin-left: 10px;
+    margin-right: 6px;
+    flex-shrink: 0;
+}
+
+.uc-memory-search-input {
+    flex: 1;
+    min-width: 0;
+    background: transparent !important;
+    border: none !important;
+    color: #e8e8e8;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none !important;
+    padding: 8px 4px;
+}
+
+.uc-memory-search-input::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+.uc-memory-search-btn {
+    background: #84cc16;
+    color: #111;
+    border: none;
+    border-radius: 999px;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.1s ease;
+    flex-shrink: 0;
+}
+
+.uc-memory-search-btn:hover {
+    background: #65a30d;
+}
+
+.uc-memory-results-inline {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 240px;
+    overflow-y: auto;
+}
+
+.uc-ai-search-prompts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.uc-ai-search-prompt-btn {
+    background: transparent;
+    color: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 12px;
+    font-family: inherit !important;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.uc-ai-search-prompt-btn:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.uc-ai-search-answer {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #e8e8e8;
+    margin-top: 16px;
+    white-space: pre-wrap;
+}
+
+.uc-memory-result-btn-inline {
+    width: 100%;
+    text-align: left;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.uc-memory-result-btn-inline:hover {
+    border-color: limegreen;
+}

@@ -1,0 +1,64 @@
+{
+    "manifest_version": 3,
+    "name": "UnderControl",
+    "description": "This extension will allow many shortcuts to help during studying blogs/similar websites !!",
+    "version": "1.0.0",
+    "permissions": [
+        "scripting",
+        "tabs",
+        "tabGroups",
+        "activeTab",
+        "declarativeNetRequest",
+        "storage"
+    ],
+    "host_permissions": [
+        "*://www.youtube.com/*",
+        "https://api.openai.com/*",
+        "https://api.anthropic.com/*",
+        "https://generativelanguage.googleapis.com/*",
+        "https://openrouter.ai/*",
+        "https://api.groq.com/*",
+        "http://localhost/*",
+        "http://127.0.0.1/*"
+    ],
+    "action": {
+        "default_popup": "index.html",
+        "default_icon": "vite.svg"
+    },
+    "background": {
+        "service_worker": "functions/background.js",
+        "type": "module"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "functions/contentScript.js",
+                "functions/pageAi.js"
+            ],
+            "css": [
+                "styles/styles.css"
+            ]
+        },
+        {
+            "matches": ["*://www.youtube.com/shorts/*"],
+            "js": ["functions/redirect.js"],
+            "run_at": "document_start"
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "resources": [
+                "assets/*.png",
+                "assets/Montserrat300.ttf",
+                "assets/Montserrat400.ttf",
+                "assets/Ubuntu400.ttf"
+            ]
+        }
+    ]
+}
